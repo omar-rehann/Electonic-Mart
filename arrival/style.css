@@ -1,0 +1,172 @@
+body {
+    font-family: "Cairo", sans-serif;
+    background-color: #F8F9FA;
+}
+
+body header nav {
+    background-color: white;
+}
+
+.background {
+    background-color: white;
+}
+
+.postion {
+    position: relative;
+    top: 50px;
+}
+
+@media (max-width:767px) {
+    .postion {
+        position: relative;
+        top: 40px;
+    }
+}
+
+.padding {
+    padding: 10px;
+    line-height: 2;
+}
+
+.details_box {
+    background-color: #FFFFFF;
+    padding: 10px;
+    text-align: center;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+    margin: 10px 0px;
+}
+
+section .products .continer::before,
+section .phones .continer::before {
+    content: "";
+    position: absolute;
+    width: 100%;
+    height: 2px;
+    bottom: -20px;
+    background-color: gold;
+    left: 0px;
+    border-radius: 5px;
+}
+
+
+/* Animation  */
+
+.anamation .row .image {
+    position: relative;
+    overflow: hidden;
+}
+
+.anamation .row .image img {
+    transition: transform 0.3s ease;
+}
+
+.anamation .row .image:hover img {
+    transform: scale(1.1);
+}
+
+.anamation .row .image::before {
+    content: "";
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(255, 255, 255, 0.4);
+    opacity: 0;
+    transition: opacity 0.3s ease;
+}
+
+.anamation .row .image:hover::before {
+    opacity: 1;
+}
+
+.anamation .row .image::after {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient( to right, rgba(255, 255, 255, 0), rgba(255, 255, 255, 0.5), rgba(255, 255, 255, 0));
+    animation: shine 1.5s ease infinite;
+    opacity: 0;
+}
+
+.anamation .row .image:hover::after {
+    opacity: 1;
+}
+
+@keyframes shine {
+    0% {
+        left: -100%;
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        left: 100%;
+        opacity: 0;
+    }
+}
+
+
+/* start footer */
+
+.footer {
+    background-color: black;
+    min-height: 50vh;
+    padding: 40px;
+}
+
+.footer {
+    gap: 30px;
+    color: white;
+}
+
+.footer .box li a {
+    color: white;
+    list-style-type: none;
+    transition: 0.3s;
+}
+
+.footer .box li a:hover {
+    color: #2196f3;
+}
+
+.footer .box i {
+    font-size: 25px;
+    margin-right: 4px;
+    margin-left: 5px;
+}
+
+.footer .box img {
+    max-width: 45%;
+    flex-wrap: wrap;
+    margin: 10px 0px;
+    border-radius: 10px;
+    transition: 2s;
+    cursor: pointer;
+}
+
+.footer .box img:hover {
+    transform: scale(1.2);
+}
+
+.footer .box {
+    line-height: 2;
+}
+
+.footer .box li {
+    list-style-type: none;
+    border-bottom: solid 1px #777;
+}
+
+.footer .box li a i {
+    font-size: 15px;
+    vertical-align: middle;
+}
+
+
+/* end footer */
