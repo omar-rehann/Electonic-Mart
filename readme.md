@@ -3,7 +3,7 @@
 A modern, responsive e-commerce web application built to showcase products, manage a shopping cart, and simulate a seamless user experience. Designed with clean UI, modular code, and scalable architecture.
 
 ## 🔗 Live Demo
-[View Website](https://omar-rehann.github.io/Cava-Ecommerce/)
+[View Website](https://omar-rehann.github.io/Electonic-Mart/)
 
 ## 🛠️ Technologies Used
 - HTML5
